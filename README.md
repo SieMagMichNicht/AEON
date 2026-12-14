@@ -2,9 +2,9 @@
 
 Deine Notizen als räumliches Wissensnetz. Importiere Text oder Markdown, verbinde zwei Gedanken und fliege durch das Netz rund um ein in Echtzeit gerendertes Schwarzes Loch.
 
-**[Windows herunterladen](https://github.com/SieMagMichNicht/AEON/releases/download/v1.0.0/AEON-Windows-x64.msi)　·　[Mac herunterladen](https://github.com/SieMagMichNicht/AEON/releases/download/v1.0.0/AEON-macOS-Apple-Silicon.zip)**
+**[Windows herunterladen](https://github.com/SieMagMichNicht/AEON/releases/download/v1.1.0/AEON-Windows-x64.msi)　·　[Mac herunterladen](https://github.com/SieMagMichNicht/AEON/releases/download/v1.1.0/AEON-macOS-Apple-Silicon.zip)**
 
-Kostenlose Version 1.0.0 · Deutsch · Kein AEON-Konto erforderlich
+Kostenlose Version 1.1.0 · Deutsch · Kein AEON-Konto erforderlich
 
 ![AEON mit 256 Testknoten, auf macOS in Metal gerendert](AEON.png)
 
@@ -12,11 +12,11 @@ Kostenlose Version 1.0.0 · Deutsch · Kein AEON-Konto erforderlich
 
 | System | Download | Erste Schritte |
 | --- | --- | --- |
-| Windows x64 mit Direct3D 11 | [Installer · MSI](https://github.com/SieMagMichNicht/AEON/releases/download/v1.0.0/AEON-Windows-x64.msi) | Installer öffnen, danach **AEON Public** im Startmenü wählen. |
-| Windows x64 ohne Installation | [ZIP](https://github.com/SieMagMichNicht/AEON/releases/download/v1.0.0/AEON-Windows-x64.zip) | Komplett entpacken und **AEON-Singularity.exe** im entpackten Ordner starten. |
-| macOS 13 oder neuer mit Apple Silicon | [ZIP](https://github.com/SieMagMichNicht/AEON/releases/download/v1.0.0/AEON-macOS-Apple-Silicon.zip) | Entpacken und **AEON Public.app** in den Ordner Programme ziehen. Intel-Macs werden nicht unterstützt. |
+| Windows x64 mit Direct3D 11 | [Installer · MSI](https://github.com/SieMagMichNicht/AEON/releases/download/v1.1.0/AEON-Windows-x64.msi) | Installer öffnen, danach **AEON Public** im Startmenü wählen. |
+| Windows x64 ohne Installation | [ZIP](https://github.com/SieMagMichNicht/AEON/releases/download/v1.1.0/AEON-Windows-x64.zip) | Komplett entpacken und **AEON-Singularity.exe** im entpackten Ordner starten. |
+| macOS 13 oder neuer mit Apple Silicon | [ZIP](https://github.com/SieMagMichNicht/AEON/releases/download/v1.1.0/AEON-macOS-Apple-Silicon.zip) | Entpacken und **AEON Public.app** in den Ordner Programme ziehen. Intel-Macs werden nicht unterstützt. |
 
-Windows kann vor dem unsignierten Download warnen. Die Mac-App ist lokal signiert und nicht von Apple notarisiert. macOS kann den Start blockieren. [SHA-256-Prüfsummen](https://github.com/SieMagMichNicht/AEON/releases/download/v1.0.0/SHA256SUMS.txt) · [Alle Versionen](https://github.com/SieMagMichNicht/AEON/releases)
+Windows kann vor dem unsignierten Download warnen. Die Mac-App ist lokal signiert und nicht von Apple notarisiert. macOS kann den Start blockieren. [SHA-256-Prüfsummen](https://github.com/SieMagMichNicht/AEON/releases/download/v1.1.0/SHA256SUMS.txt) · [Alle Versionen](https://github.com/SieMagMichNicht/AEON/releases)
 
 ## Dein erstes Netz
 
@@ -25,6 +25,15 @@ Windows kann vor dem unsignierten Download warnen. Die Mac-App ist lokal signier
 3. Ziehe zum Drehen, scrolle zum Zoomen und klicke einen Lichtpunkt an. **R** setzt die Kamera zurück.
 
 Das Bild zeigt Testdaten. Dein Notizbuch startet leer. Klicke auf eine Verbindung, um entlang der leuchtenden Linie zum nächsten Knoten zu fliegen. Hilfe und Updates findest du unter Windows mit **F1** und auf dem Mac im Menü **…**.
+
+## Automatische KI-Notizen
+
+Einmal aktivieren, danach verknüpft Ask AEON Fragen und Antworten automatisch mit deinen Notizen.
+
+- **Windows** · Unter **… → KI-Notizen** einschalten. Mit **Strg+J** Ask AEON öffnen und Quellen suchen. Verknüpft werden zitierte Notizen oder der erste Treffer.
+- **Mac** · Notiz öffnen und in **Ask AEON** den Schalter **Fragen und Antworten automatisch lokal verknüpfen** aktivieren. Die ausgewählte Notiz wird zur Quelle.
+
+Standardmäßig ist die Funktion aus. Nach dem Einschalten werden Fragen als Titel und Antworten als Inhalt gespeichert. Keine Geheimnisse eingeben. Die Option gilt nur innerhalb von Ask AEON. Externe Chats werden nicht mitgelesen.
 
 ## Deine Daten
 
